@@ -1,0 +1,9 @@
+# Versiones verificadas juntas (diciembre de 2026)
+mediapipe==1.2.3        # API Tasks: HandLandmarker (la antigua mp.solutions ya no existe en 1.x)
+gradio==6.32.0          # theme/css se pasan a launch(); WebcamOptions(mirror=True)
+opencv-python-headless>=4.10   # en servidor; mediapipe trae opencv-contrib
+numpy>=2.0
+pandas>=2.2
+pillow>=10.1
+matplotlib>=3.8         # dependencia de mediapipe; aporta la fuente DejaVu (tildes y ñ)
+pytest>=8               # solo para las pruebas

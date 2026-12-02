@@ -1,0 +1,11 @@
+# Despliegue permanente en Render (plan gratuito). Render → New → Blueprint → este repositorio.
+services:
+  - type: web
+    name: busca-el-animalito
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt && python -c "import vision; vision.ensure_model()"
+    startCommand: python app.py --host 0.0.0.0
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.12.8

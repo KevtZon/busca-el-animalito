@@ -1,0 +1,4 @@
+id_sesion,duracion_s,puntuacion,objetivos_presentados,animales_atrapados,intentos,aciertos,errores,tiempos_agotados,precision_pct,tiempo_reaccion_promedio_s,nivel_alcanzado,racha_maxima,detecciones_validas,fotogramas_procesados,tasa_deteccion_pct,deshacer_usados,marca_tiempo_unix
+1,17.6,4551,20,20,20,20,0,0,100.0,0.88,5,20,189,189,100.0,0,1796160007
+2,29.4,3890,21,20,23,20,3,1,86.96,1.24,5,9,307,307,100.0,0,1796160008
+3,45.0,2883,22,20,29,20,9,2,68.97,1.765,5,5,463,463,100.0,0,1796160009
